@@ -8,5 +8,5 @@ This work has been supported by the following project and funding programme:
 - **Project code / reference:** TSI-100130-2024-69.
 
 <p align="center">
-  <img src="banner-footer.png" alt="Funding institutions and acknowledgements" width="100%">
+  <img src="images/banner-footer.png" alt="Funding institutions and acknowledgements" width="100%">
 </p>
